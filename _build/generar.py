@@ -64,7 +64,7 @@ DEALER = {
     "address": {"@type": "PostalAddress", "streetAddress": NEGOCIO["calle"], "postalCode": NEGOCIO["cp"],
                 "addressLocality": NEGOCIO["ciudad"], "addressRegion": "Comunidad de Madrid", "addressCountry": "ES"},
     "openingHoursSpecification": HORAS, "brand": {"@type": "Brand", "name": "Royal Enfield"},
-    "geo": GEO, "hasMap": GMAPS, "sameAs": [NEGOCIO["instagram"], GMAPS],
+    "geo": GEO, "hasMap": GMAPS, "sameAs": [NEGOCIO["instagram"], GMAPS, "https://maps.google.com/?cid=14494654324106416350"],
     "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "bestRating": "5", "ratingCount": "700"},
     "parentOrganization": {"@type": "Organization", "name": "Duomo Motor Bikes", "url": "https://duomomotor.com/"},
 }
