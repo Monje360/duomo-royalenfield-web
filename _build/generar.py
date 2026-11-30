@@ -16,7 +16,7 @@ M = json.load(open(os.path.join(ROOT, "_build", "modelos.json"), encoding="utf-8
 TODAY = datetime.date.today().isoformat()
 
 # ------------------------------------------------------------------ DATOS
-SITE = "https://royalenfield.duomomotor.com"
+SITE = "https://royalenfieldmadridsur.com"
 NEGOCIO = {
     "nombre": "Royal Enfield Madrid Sur · Duomo Motor Bikes",
     "razon": "DUOMO MOTOR BIKES S.L.",
@@ -171,7 +171,7 @@ def footer():
         </address>
       </div>
     </div>
-    <div class="wrap footer-brands"><span>Duomo Motor Bikes, concesionario oficial multimarca en Móstoles:</span> <a href="https://duomomotor.com/">Duomo Motor Bikes</a> · <a href="https://suzuki.duomomotor.com/">Suzuki</a> · <a href="https://zontes.duomomotor.com/">Zontes</a> · <a href="https://voge.duomomotor.com/">Voge</a></div>
+    <div class="wrap footer-brands"><span>Duomo Motor Bikes, concesionario oficial multimarca en Móstoles:</span> <a href="https://duomomotor.com/">Duomo Motor Bikes</a> · <a href="https://suzukimadridsur.com/">Suzuki</a> · <a href="https://zontesmadridsur.com/">Zontes</a> · <a href="https://vogemadridsur.com/">Voge</a></div>
     <div class="wrap footer-bottom">
       <span>© <span id="year">{datetime.date.today().year}</span> {NEGOCIO["razon"]}. Todos los derechos reservados.</span>
       <span><a href="/aviso-legal/">Aviso Legal</a> · <a href="/politica-de-cookies/">Política de Cookies</a> · <a href="/politicas-de-privacidad/">Políticas de Privacidad</a></span>
@@ -740,7 +740,7 @@ def page_nosotros():
         <p>Somos un <b>concesionario oficial multimarca ubicado en Móstoles (Madrid)</b>, especializado en motos de media cilindrada y en ofrecer a cada motorista una experiencia completa, cercana y profesional.</p>
         <p>Nuestra historia nace de una auténtica pasión por el motor y de una sólida tradición familiar en automoción que se remonta a <b>1960</b>. Décadas de experiencia que nos han permitido construir una base de conocimiento, compromiso y confianza con nuestros clientes.</p>
         <p>En <b>2020</b> iniciamos una nueva etapa centrada exclusivamente en las dos ruedas con la creación de <b>Duomo Motor Bikes</b>, reuniendo un equipo altamente cualificado preparado para asesorarte en cada paso: desde la elección de tu moto hasta su mantenimiento y personalización.</p>
-        <p>Hoy ponemos a tu disposición una amplia exposición con <b>más de 100 motocicletas</b>, donde podrás descubrir la <b>gama completa de Royal Enfield</b>, junto a otras marcas referentes como <a href="https://voge.duomomotor.com/">Voge</a> y <a href="https://zontes.duomomotor.com/">Zontes</a>. Una selección pensada para adaptarse a diferentes estilos de conducción, necesidades y niveles de experiencia.</p>
+        <p>Hoy ponemos a tu disposición una amplia exposición con <b>más de 100 motocicletas</b>, donde podrás descubrir la <b>gama completa de Royal Enfield</b>, junto a otras marcas referentes como <a href="https://vogemadridsur.com/">Voge</a> y <a href="https://zontesmadridsur.com/">Zontes</a>. Una selección pensada para adaptarse a diferentes estilos de conducción, necesidades y niveles de experiencia.</p>
         <p>Pero nuestra relación contigo no termina con la compra. En nuestras instalaciones también encontrarás:</p>
         <ul><li>Taller propio especializado</li><li>Servicio postventa</li><li>Recambios originales y neumáticos</li><li>Boutique con equipamiento para el motorista</li></ul>
         <p>Todo ello para ofrecerte un <b>servicio integral</b>, cómodo y seguro, antes, durante y después de tu compra.</p>

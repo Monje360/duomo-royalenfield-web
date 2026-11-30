@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_build/
 
-Sitemap: https://royalenfield.duomomotor.com/sitemap.xml
+Sitemap: https://royalenfieldmadridsur.com/sitemap.xml

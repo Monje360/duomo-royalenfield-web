@@ -4,6 +4,28 @@
   "trailingSlash": true,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "royalenfield.duomomotor.com"
+        }
+      ],
+      "destination": "https://royalenfieldmadridsur.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.royalenfield.duomomotor.com"
+        }
+      ],
+      "destination": "https://royalenfieldmadridsur.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/tienda/",
       "destination": "/#gama",
       "permanent": true
