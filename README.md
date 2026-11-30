@@ -1,6 +1,6 @@
 # Royal Enfield Madrid Sur · Duomo Motor Bikes
 
-Web estática de royalenfieldmadridsur.com (Móstoles).
+Web estática de royalenfield.duomomotor.com (Móstoles).
 
 - Generar: `python3 _build/generar.py` (lee `_build/modelos.json`).
 - Despliegue: Vercel.
