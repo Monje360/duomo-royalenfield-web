@@ -65,15 +65,14 @@ DEALER = {
                 "addressLocality": NEGOCIO["ciudad"], "addressRegion": "Comunidad de Madrid", "addressCountry": "ES"},
     "openingHoursSpecification": HORAS, "brand": {"@type": "Brand", "name": "Royal Enfield"},
     "geo": GEO, "hasMap": GMAPS, "sameAs": [NEGOCIO["instagram"], GMAPS, "https://maps.google.com/?cid=14494654324106416350"],
-    "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.8", "bestRating": "5", "ratingCount": "700"},
     "parentOrganization": {"@type": "Organization", "name": "Duomo Motor Bikes", "url": "https://duomomotor.com/"},
 }
 
 # ------------------------------------------------------------------ PLANTILLA
 def head(title, desc, path, og_img="/assets/img/og/royal-enfield-madrid-sur.jpg", ld=(), noindex=False, preload=None):
     # SEO: títulos ≤ 62 y descripciones ≤ 158 caracteres (Google corta lo demás)
-    if len(title) > 62 and " | " in title: title = title.rsplit(" | ", 1)[0]
-    if len(title) > 62 and " · " in title: title = title.rsplit(" · ", 1)[0]
+    if len(title) > 60 and " | " in title: title = title.rsplit(" | ", 1)[0]
+    if len(title) > 60 and " · " in title: title = title.rsplit(" · ", 1)[0]
     if len(desc) > 158:
         _c = desc[:158]; _p = _c.rfind(". ")
         desc = _c[:_p + 1] if _p > 90 else _c.rsplit(" ", 1)[0].rstrip(",;:") + "…"
@@ -520,7 +519,7 @@ def blog_rerender(tpl, posts):
         fills = json.load(open(fp, encoding="utf-8"))
         fills["%%RELACIONADOS%%"] = blog_relacionados(p, posts)
         _t = html.unescape(fills.get("%%TITLE%%", ""))
-        if len(_t) > 62 and " | " in _t: fills["%%TITLE%%"] = e(_t.rsplit(" | ", 1)[0])
+        if len(_t) > 60 and " | " in _t: fills["%%TITLE%%"] = e(_t.rsplit(" | ", 1)[0])
         fills["%%CTA_BAND%%"] = band
         html_ = tpl
         for k, v in fills.items(): html_ = html_.replace(k, v)
@@ -559,14 +558,14 @@ def stats_html():
         <div class="stat reveal"><b>+<span data-count="20">20</span></b><span>Profesionales dedicados a ti</span></div>
         <div class="stat reveal reveal-d1"><b>+<span data-count="50">50</span></b><span>Años de experiencia y dedicación</span></div>
         <div class="stat reveal reveal-d2"><b>+<span data-count="1200">1200</span> m²</b><span>De exposición en Madrid Sur</span></div>
-        <div class="stat reveal reveal-d3"><b>4.8</b><span>+700 vecinos de Madrid Sur satisfechos · <a href="{GMAPS}" target="_blank" rel="noopener">Google</a></span></div>
+        <div class="stat reveal reveal-d3"><b>4,7</b><span>Más de 900 reseñas de vecinos de Madrid Sur · <a href="{GMAPS}" target="_blank" rel="noopener">Google</a></span></div>
       </div>"""
 
 def page_home():
     slides = "".join(f'<div class="hero__slide{" is-active" if i == 0 else ""}"><img src="/assets/img/hero/royal-enfield-madrid-sur-{i+1}.webp" alt="" width="1600" height="900"{"" if i == 0 else " loading=\"lazy\""}></div>' for i in range(3))
     textos = "".join(f'''<div class="hero__txt{" is-active" if i == 0 else ""}" data-slide="{i}"{"" if i == 0 else " hidden"}>
-          <span class="eyebrow">{t}</span>
-          {"<h1>" if i == 0 else "<h2 class='h1'>"}{h}{"</h1>" if i == 0 else "</h2>"}
+          {'<h1 class="eyebrow">Concesionario oficial Royal Enfield en Madrid Sur</h1>' if i == 0 else f'<span class="eyebrow">{t}</span>'}
+          <h2 class="h1">{h}</h2>
           <p class="lead">{d}</p>
           <div class="hero__actions"><a class="btn btn--primary" href="#gama">Descubre tu modelo</a><a class="btn btn--ghost-light" href="/solicitud-de-prueba/">Solicita una prueba</a></div>
         </div>''' for i, (t, h, d) in enumerate(BENEFICIOS))
@@ -591,7 +590,7 @@ def page_home():
       <div class="trust__item"><span class="trust__ico">{ICO["shield"]}</span><span><b>Oficial</b>Concesionario Royal Enfield</span></div>
       <div class="trust__item"><span class="trust__ico">{ICO["wrench"]}</span><span><b>Especialistas</b>Taller especializado</span></div>
       <div class="trust__item"><span class="trust__ico">{ICO["euro"]}</span><span><b>A medida</b>Financiación con o sin entrada</span></div>
-      <div class="trust__item"><span class="trust__ico">{ICO["star"]}</span><span><b>4.8 en Google</b>+700 vecinos satisfechos</span></div>
+      <div class="trust__item"><span class="trust__ico">{ICO["star"]}</span><span><b>4,7 en Google</b>Más de 900 reseñas</span></div>
     </div>
   </section>
 
@@ -640,11 +639,21 @@ def page_home():
   </section>
   {cta_band()}
 """
-    write("/", head("Royal Enfield Madrid Sur · Concesionario oficial en Móstoles",
+    write("/", head("Royal Enfield Madrid: concesionario oficial en Móstoles",
                     f"Concesionario oficial Royal Enfield en Móstoles: toda la gama Royal Enfield desde {eur(precio_min())}, taller especializado, financiación a tu medida y prueba.",
                     "/", ld=ld, preload="/assets/img/hero/royal-enfield-madrid-sur-1.webp") + header("inicio") + body + footer())
 
 # ------------------------------------------------------------------ MODELO
+KEEP = {"ABS", "TFT", "LED", "USB", "GPS", "RPM", "ECU", "LCD", "A2", "RE", "CC", "CV", "NM", "KM", "TBT", "EFI", "UCE", "IP", "SOHC", "DOHC"}
+def sentence(t):
+    letras = [c for c in t if c.isalpha()]
+    if not letras or sum(c.isupper() for c in letras) / len(letras) < .8: return t
+    out = []
+    for i, w in enumerate(t.split(" ")):
+        if w.upper() in KEEP or any(ch.isdigit() for ch in w): out.append(w)
+        else: out.append(w.capitalize() if i == 0 else w.lower())
+    return " ".join(out)
+
 def page_model(m):
     fn = full(m); url = model_url(m); q = quote(m["name"])
     tabs = "".join(f'<button class="ctab{" active" if i == 0 else ""}" type="button" role="tab" aria-selected="{"true" if i == 0 else "false"}" data-color="{i}">{e(c["name"])}</button>' for i, c in enumerate(m["colors"]))
@@ -656,7 +665,7 @@ def page_model(m):
           <p class="cpane__price"><span>{e(c["name"])}</span> <b>{eur(c["price"])}</b></p>
         </div>"""
     prices = "".join(f'<li><span>{e(c["name"])}</span><b>{eur(c["price"])}</b></li>' for c in m["colors"])
-    equip = "".join(f"""<div class="ecard reveal">{f'<img src="/{q_["img"]["img"]}" alt="{e(fn)}: {e(q_["title"].lower())}" width="{q_["img"]["w"]}" height="{q_["img"]["h"]}" loading="lazy" decoding="async">' if q_["img"] else ''}<div class="ecard__body"><h3>{e(q_["title"])}</h3>{f'<p>{e(q_["text"])}</p>' if q_["text"] else ''}</div></div>""" for q_ in m["equip"])
+    equip = "".join(f"""<div class="ecard reveal">{f'<img src="/{q_["img"]["img"]}" alt="{e(fn)}: {e(q_["title"].lower())}" width="{q_["img"]["w"]}" height="{q_["img"]["h"]}" loading="lazy" decoding="async">' if q_["img"] else ''}<div class="ecard__body"><h3>{e(sentence(q_["title"]))}</h3>{f'<p>{e(q_["text"])}</p>' if q_["text"] else ''}</div></div>""" for q_ in m["equip"])
     gal = "".join(f'<figure><img src="/{g["img"]}" alt="{e(fn)} · foto {i+1}" width="{g["w"]}" height="{g["h"]}" loading="lazy" decoding="async"></figure>' for i, g in enumerate(m["gallery"]))
     mot = m["motor"]
     motor = f"""<section class="section">
@@ -729,7 +738,7 @@ def page_nosotros():
     <div class="hero__bg"><img src="/assets/img/empresa/concesionario-duomo-motor-bikes.webp" alt="" width="1600" height="900"></div>
     <div class="wrap"><div class="hero__inner">
       <span class="eyebrow">Sobre nosotros</span>
-      <h1>Duomo Motor Bikes — Concesionario Royal Enfield en Madrid</h1>
+      <h1>Duomo Motor Bikes, concesionario Royal Enfield en Madrid Sur</h1>
     </div></div>
   </section>
   {crumbs_html(crumbs)}
@@ -829,7 +838,7 @@ def page_form(tipo):
           <div class="info-item"><div class="info-item__ico">{ICO["tel"]}</div><div><h3>Teléfono</h3><a href="tel:{NEGOCIO["telIntl"]}">{NEGOCIO["tel"]}</a></div></div>
           <div class="info-item"><div class="info-item__ico">{ICO["wa"]}</div><div><h3>WhatsApp</h3><a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{WHATSAPP_TXT}</a></div></div>
           <div class="info-item"><div class="info-item__ico">{ICO["mail"]}</div><div><h3>Email</h3><a href="mailto:{NEGOCIO["email"]}">{NEGOCIO["email"]}</a></div></div>
-          <div class="info-item"><div class="info-item__ico">{ICO["star"]}</div><div><h3>4.8 en Google</h3><p>+700 vecinos de Madrid Sur satisfechos</p></div></div>
+          <div class="info-item"><div class="info-item__ico">{ICO["star"]}</div><div><h3>4,7 en Google</h3><p>Más de 900 reseñas de vecinos de Madrid Sur</p></div></div>
           <iframe class="map-embed" src="{MAPS_EMBED}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Royal Enfield Madrid Sur"></iframe>
         </div>
       </div>
@@ -873,7 +882,7 @@ def seo_files():
 - Dirección: {DIRECCION}
 - Teléfono: {NEGOCIO['tel']} · WhatsApp: {WHATSAPP_TXT}
 - Email: {NEGOCIO['email']}
-- Valoración: 4.8 en Google (+700 reseñas)
+- Valoración: 4,7 en Google (más de 900 reseñas)
 
 ## Páginas principales
 - [Inicio]({SITE}/)
