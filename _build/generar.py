@@ -80,7 +80,6 @@ def head(title, desc, path, og_img="/assets/img/og/royal-enfield-madrid-sur.jpg"
     ld_html = "\n".join(jsonld(x) for x in ld)
     pre = f'<link rel="preload" as="image" href="{preload}" fetchpriority="high">' if preload else ""
     robots = '<meta name="robots" content="noindex, follow">' if noindex else '<meta name="robots" content="index, follow, max-image-preview:large">'
-    fonts = "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Montserrat:wght@400;500;600;700&display=swap"
     return f"""<!DOCTYPE html>
 <html lang="es" class="no-js">
 <head>
@@ -106,10 +105,7 @@ def head(title, desc, path, og_img="/assets/img/og/royal-enfield-madrid-sur.jpg"
   <link rel="icon" href="/favicon.png" sizes="32x32">
   <link rel="apple-touch-icon" href="/assets/img/logo/icon-180.png">
   <link rel="manifest" href="/site.webmanifest">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="{fonts}" rel="stylesheet" media="print" onload="this.media='all'">
-  <noscript><link href="{fonts}" rel="stylesheet"></noscript>
+  <link rel="preload" href="/assets/fonts/montserrat-normal-e56e84.woff2" as="font" type="font/woff2" crossorigin>
   {pre}
   <link rel="stylesheet" href="/assets/css/style.css">
   <script>document.documentElement.classList.remove('no-js')</script>
