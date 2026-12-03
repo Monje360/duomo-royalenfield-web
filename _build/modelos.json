@@ -1299,6 +1299,112 @@
   "wpUrl": "https://royalenfield.duomomotor.com/moto/classic-650/"
  },
  {
+  "slug": "classic-650-125th-anniversary-edition",
+  "name": "Classic 650 125th Anniversary",
+  "family": "650",
+  "cc": "648",
+  "license": "A2",
+  "hero": {
+   "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-portada.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  "motor": {
+   "img": {
+    "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-motor.webp",
+    "w": 416,
+    "h": 433
+   },
+   "text": "Edición limitada que celebra 125 años de Royal Enfield con un acabado inspirado en los 120 colores de su historia. Monta el aclamado bicilíndrico paralelo de 648 cc, acabado en negro mate, con todo su carácter y su inconfundible sonido de escape.",
+   "tagline": "Motor | Classic 650 125th Anniversary"
+  },
+  "colors": [
+   {
+    "name": "Hypershift Red",
+    "price": 8700,
+    "img": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-hypershift-red.webp",
+     "w": 550,
+     "h": 450
+    },
+    "thumb": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-hypershift-red-mini.webp",
+     "w": 350,
+     "h": 230
+    }
+   }
+  ],
+  "price": 8700,
+  "main": {
+   "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-hypershift-red.webp",
+   "w": 550,
+   "h": 450
+  },
+  "equip": [
+   {
+    "title": "Acabado Hypershift",
+    "text": "El acabado Hypershift combina una base de latón con tonos profundos y dorados brillantes que cambian de color con cada movimiento: del rojo al dorado y de claro a oscuro según el ángulo desde el que se mire.",
+    "img": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-acabado-hypershift.webp",
+     "w": 450,
+     "h": 150
+    }
+   },
+   {
+    "title": "Filetes pintados a mano",
+    "text": "Pintados por los maestros artesanos de Royal Enfield, los característicos filetes son el toque final de tradición y artesanía.",
+    "img": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-filetes-pintados-a-mano.webp",
+     "w": 450,
+     "h": 150
+    }
+   },
+   {
+    "title": "Emblema dorado del 125 aniversario",
+    "text": "Un escudo dorado de los 125 años adorna el panel lateral, y el emblemático cañón de Royal Enfield en el depósito rinde homenaje a 125 años de motociclismo puro.",
+    "img": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-emblema-dorado-125-aniversario.webp",
+     "w": 450,
+     "h": 150
+    }
+   },
+   {
+    "title": "Asiento a medida",
+    "text": "Asiento monoplaza de estilo vintage en cuero marrón con pespunte acolchado, que aporta elegancia y comodidad. El asiento del acompañante se entrega en caja junto con la moto.",
+    "img": {
+     "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-asiento-a-medida.webp",
+     "w": 450,
+     "h": 150
+    }
+   }
+  ],
+  "gallery": [
+   {
+    "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-galeria-1.webp",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-galeria-2.webp",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-galeria-3.webp",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "img": "assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-galeria-4.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ],
+  "manual": "manuales/ficha-tecnica-royal-enfield-classic-650.pdf",
+  "og": "assets/img/og/royal-enfield-classic-650-125th-anniversary-edition.jpg",
+  "wpUrl": "https://www.royalenfield.com/es/es/motorcycles/classic-650-125th-anniversary-edition/"
+ },
+ {
   "slug": "continental-gt",
   "name": "Continental GT",
   "family": "650",

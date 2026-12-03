@@ -722,8 +722,11 @@ def page_model(m):
 """
     meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur. {mot['text']}" if mot["text"] else f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur: colores, precios, equipamiento y prueba en Móstoles."
     if len(meta) > 160: meta = meta[:157].rsplit(" ", 1)[0] + "…"
-    meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur (Móstoles). {m['cc']} cc, carnet {m['license']}, {len(m['colors'])} colores. Precio por color, equipamiento y prueba."
-    write(url, head(f"{fn}: precio y prueba en Móstoles", meta, url, og_img="/" + m["og"], ld=[product, crumbs_ld(crumbs)], preload="/" + hero["img"]) + header("modelos") + body + footer())
+    meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur (Móstoles). {m['cc']} cc, carnet {m['license']}, {len(m['colors'])} {'color' if len(m['colors']) == 1 else 'colores'}. Precio por color, equipamiento y prueba."
+    _t = f"{fn}: precio y prueba en Móstoles"
+    if len(_t) > 60: _t = f"{fn}: precio en Móstoles"
+    if len(_t) > 60: _t = f"{fn} en Móstoles"
+    write(url, head(_t, meta, url, og_img="/" + m["og"], ld=[product, crumbs_ld(crumbs)], preload="/" + hero["img"]) + header("modelos") + body + footer())
 
 # ------------------------------------------------------------------ NOSOTROS
 def page_nosotros():
