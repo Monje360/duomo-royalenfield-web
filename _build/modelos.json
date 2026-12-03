@@ -2493,5 +2493,144 @@
   "manual": "manuales/ficha-tecnica-royal-enfield-super-meteor-650.pdf",
   "og": "assets/img/og/royal-enfield-super-meteor-650.jpg",
   "wpUrl": "https://royalenfield.duomomotor.com/moto/super-meteor-650/"
+ },
+ {
+  "slug": "flying-flea-c6",
+  "name": "Flying Flea C6",
+  "family": "Eléctrica",
+  "cc": 0,
+  "motorTxt": "Eléctrico 15,4 kW",
+  "license": "A1",
+  "hero": {
+   "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-portada.webp",
+   "w": 1920,
+   "h": 1080
+  },
+  "motor": {
+   "img": null,
+   "text": "",
+   "tagline": ""
+  },
+  "colors": [
+   {
+    "name": "Flea Green",
+    "price": 5990,
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-flea-green.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-flea-green-mini.webp",
+     "w": 345,
+     "h": 194
+    }
+   },
+   {
+    "name": "Storm Black",
+    "price": 5990,
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-storm-black.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-storm-black-mini.webp",
+     "w": 345,
+     "h": 194
+    }
+   },
+   {
+    "name": "Parachute White",
+    "price": 5990,
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-parachute-white.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-parachute-white-mini.webp",
+     "w": 345,
+     "h": 194
+    }
+   }
+  ],
+  "price": 5990,
+  "main": {
+   "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-flea-green.webp",
+   "w": 1600,
+   "h": 900
+  },
+  "equip": [
+   {
+    "title": "Diseño neo-vintage",
+    "text": "Su diseño bebe directamente de la Flying Flea original de 1942, con unas líneas únicas que le han valido el premio Red Dot Design Award.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-1.webp",
+     "w": 700,
+     "h": 380
+    }
+   },
+   {
+    "title": "Chasis de aluminio forjado",
+    "text": "La carcasa de la batería de magnesio, el chasis de aluminio forjado y las llantas de aleación fundida reducen el peso a solo 124 kg y mejoran la eficiencia.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-2.webp",
+     "w": 700,
+     "h": 380
+    }
+   },
+   {
+    "title": "Batería con aletas",
+    "text": "Batería de 3,91 kWh con 224 celdas de níquel, cobalto y aluminio. Hasta 104 km de autonomía (WMTC urbano) y carga del 20 al 80 % en 65 minutos con cargador a bordo en cualquier enchufe de 16 A.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-3.webp",
+     "w": 700,
+     "h": 380
+    }
+   },
+   {
+    "title": "Pantalla circular TFT",
+    "text": "Conectada con la app Flying Flea y Google Maps, que recomienda paradas de carga según la batería. Carga inalámbrica para el móvil y puerto USB-C en el compartimento central.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-4.webp",
+     "w": 700,
+     "h": 380
+    }
+   },
+   {
+    "title": "Horquilla girder",
+    "text": "Como guiño neo-vintage, conserva el sistema de suspensión delantera con horquilla girder de su predecesora, reinterpretado para el siglo XXI.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-5.webp",
+     "w": 700,
+     "h": 380
+    }
+   },
+   {
+    "title": "Modos de conducción",
+    "text": "Cinco modos predeterminados o uno personalizado, control de crucero, ABS con detección del ángulo de inclinación, marcha atrás y freno de estacionamiento automático.",
+    "img": {
+     "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-6.webp",
+     "w": 700,
+     "h": 380
+    }
+   }
+  ],
+  "gallery": [
+   {
+    "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-galeria-1.webp",
+    "w": 1600,
+    "h": 900
+   },
+   {
+    "img": "assets/img/modelos/flying-flea-c6/royal-enfield-flying-flea-c6-galeria-2.webp",
+    "w": 1600,
+    "h": 900
+   }
+  ],
+  "manual": "",
+  "og": "assets/img/og/royal-enfield-flying-flea-c6.jpg",
+  "wpUrl": "https://flyingflea.royalenfield.com/es/es/product/c6/"
  }
 ]

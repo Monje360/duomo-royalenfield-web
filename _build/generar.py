@@ -39,7 +39,7 @@ MAPS_DIR = "https://www.google.com/maps/dir/?api=1&destination=Duomo+Motor+Bikes
 GEO = {"@type": "GeoCoordinates", "latitude": 40.3156913, "longitude": -3.8449764}
 GMAPS = "https://maps.google.com/?cid=11488602729117650723"
 INDEXNOW_KEY = "9b3e5c71a2f84d06e1c7b9a3f5d2e840"
-FAMS = [("350", "Gama 350", "Monocilíndricas de 349 cc"), ("450", "Gama 450", "Sherpa 450 de 452 cc"), ("650", "Gama 650", "Bicilíndricas de 648 cc")]
+FAMS = [("350", "Gama 350", "Monocilíndricas de 349 cc"), ("450", "Gama 450", "Sherpa 450 de 452 cc"), ("650", "Gama 650", "Bicilíndricas de 648 cc"), ("Eléctrica", "Flying Flea", "Eléctrica urbana, carnet A1 o B")]
 CREDITO = "Duomo Motor Bikes, concesionario oficial Royal Enfield en Móstoles (Madrid)."
 
 def e(s): return html.escape(str(s), quote=True)
@@ -722,7 +722,7 @@ def page_model(m):
 """
     meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur. {mot['text']}" if mot["text"] else f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur: colores, precios, equipamiento y prueba en Móstoles."
     if len(meta) > 160: meta = meta[:157].rsplit(" ", 1)[0] + "…"
-    meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur (Móstoles). {m['cc']} cc, carnet {m['license']}, {len(m['colors'])} {'color' if len(m['colors']) == 1 else 'colores'}. Precio por color, equipamiento y prueba."
+    meta = f"{fn} desde {eur(m['price'])} en Royal Enfield Madrid Sur (Móstoles). {m.get('motorTxt') or str(m['cc']) + ' cc'}, carnet {m['license']}, {len(m['colors'])} {'color' if len(m['colors']) == 1 else 'colores'}. Precio por color, equipamiento y prueba."
     _t = f"{fn}: precio y prueba en Móstoles"
     if len(_t) > 60: _t = f"{fn}: precio en Móstoles"
     if len(_t) > 60: _t = f"{fn} en Móstoles"
@@ -919,7 +919,7 @@ def _fichas():
         d[m["slug"]] = {"name": m["name"], "full": full(m), "cat": f'Gama {m["family"]}', "url": model_url(m),
             "price": m["price"], "pvp": None, "desde": len({c.get("price") for c in m["colors"]}) > 1,
             "desc": _corta((m.get("motor") or {}).get("text", "")),
-            "specs": [["Gama", m["family"]], ["Cilindrada", f'{m["cc"]} cc'], ["Carnet", m["license"]], ["Colores", str(len(m["colors"]))]],
+            "specs": [["Gama", m["family"]], (["Motor", m["motorTxt"]] if m.get("motorTxt") else ["Cilindrada", f'{m["cc"]} cc']), ["Carnet", m["license"]], ["Colores", str(len(m["colors"]))]],
             "colors": [{"name": c["name"], "img": c["img"]["img"], "thumb": (c.get("thumb") or {}).get("img"), "price": c.get("price")} for c in m["colors"]]}
     open(os.path.join(ROOT, "assets", "js", "fichas.json"), "w", encoding="utf-8").write(json.dumps(d, ensure_ascii=False, separators=(",", ":")))
 _fichas()
