@@ -21,57 +21,57 @@
   },
   "colors": [
    {
-    "name": "Dapper Grey",
+    "name": "Tokyo Black",
+    "price": 4287,
+    "img": {
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-tokyo-black.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-tokyo-black-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "London Red",
+    "price": 4287,
+    "img": {
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-london-red.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-london-red-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Graphite Grey",
     "price": 4187,
     "img": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-grey.webp",
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-graphite-grey.webp",
      "w": 1600,
      "h": 900
     },
     "thumb": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-grey-mini.webp",
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-graphite-grey-mini.webp",
      "w": 85,
      "h": 85
     }
    },
    {
-    "name": "Rebel Blue",
-    "price": 4287,
+    "name": "Rio White",
+    "price": 4187,
     "img": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-rebel-blue.webp",
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-rio-white.webp",
      "w": 1600,
      "h": 900
     },
     "thumb": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-rebel-blue-mini.webp",
-     "w": 85,
-     "h": 85
-    }
-   },
-   {
-    "name": "Dapper Orange",
-    "price": 4287,
-    "img": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-orange.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-orange-mini.webp",
-     "w": 85,
-     "h": 85
-    }
-   },
-   {
-    "name": "Dapper Green",
-    "price": 4287,
-    "img": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-green.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-green-mini.webp",
+     "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-rio-white-mini.webp",
      "w": 85,
      "h": 85
     }
@@ -79,7 +79,7 @@
   ],
   "price": 4187,
   "main": {
-   "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-dapper-grey.webp",
+   "img": "assets/img/modelos/hntr-350/royal-enfield-hntr-350-tokyo-black.webp",
    "w": 1600,
    "h": 900
   },
@@ -173,65 +173,65 @@
   },
   "colors": [
    {
-    "name": "Fireball Black",
-    "price": 4387,
-    "img": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-black.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-black-mini.webp",
-     "w": 400,
-     "h": 225
-    }
-   },
-   {
-    "name": "Fireball Red",
-    "price": 4387,
-    "img": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-red.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-red-mini.webp",
-     "w": 400,
-     "h": 225
-    }
-   },
-   {
-    "name": "Stellar Black",
-    "price": 4487,
-    "img": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-stellar-black.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-stellar-black-mini.webp",
-     "w": 400,
-     "h": 225
-    }
-   },
-   {
-    "name": "Aurora Blue",
+    "name": "Supernova Black",
     "price": 4587,
     "img": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-aurora-blue.webp",
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-supernova-black.webp",
      "w": 1600,
      "h": 900
     },
     "thumb": {
-     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-aurora-blue-mini.webp",
-     "w": 400,
-     "h": 225
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-supernova-black-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Aurora Retro Green",
+    "price": 4587,
+    "img": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-aurora-retro-green.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-aurora-retro-green-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Stellar Grey",
+    "price": 4487,
+    "img": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-stellar-grey.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-stellar-grey-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Fireball Orange",
+    "price": 4387,
+    "img": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-orange.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-orange-mini.webp",
+     "w": 85,
+     "h": 85
     }
    }
   ],
   "price": 4387,
   "main": {
-   "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-fireball-black.webp",
+   "img": "assets/img/modelos/meteor-350/royal-enfield-meteor-350-supernova-black.webp",
    "w": 1600,
    "h": 900
   },
@@ -389,7 +389,7 @@
     }
    },
    {
-    "name": "Esmerald",
+    "name": "Emerald",
     "price": 5087,
     "img": {
      "img": "assets/img/modelos/classic-350/royal-enfield-classic-350-esmerald.webp",
@@ -493,20 +493,6 @@
     },
     "thumb": {
      "img": "assets/img/modelos/bullet-350/royal-enfield-bullet-350-standard-black-mini.webp",
-     "w": 345,
-     "h": 220
-    }
-   },
-   {
-    "name": "Black Gold",
-    "price": 5187,
-    "img": {
-     "img": "assets/img/modelos/bullet-350/royal-enfield-bullet-350-black-gold.webp",
-     "w": 1420,
-     "h": 950
-    },
-    "thumb": {
-     "img": "assets/img/modelos/bullet-350/royal-enfield-bullet-350-black-gold-mini.webp",
      "w": 345,
      "h": 220
     }
@@ -769,22 +755,36 @@
   },
   "colors": [
    {
-    "name": "Playa Black",
-    "price": 5397,
+    "name": "Apex Red",
+    "price": 5387,
     "img": {
-     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-playa-black.webp",
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-apex-red.webp",
      "w": 1600,
      "h": 900
     },
     "thumb": {
-     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-playa-black-mini.webp",
-     "w": 345,
-     "h": 220
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-apex-red-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Apex Black",
+    "price": 5387,
+    "img": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-apex-black.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-apex-black-mini.webp",
+     "w": 85,
+     "h": 85
     }
    },
    {
     "name": "Shadow Ash",
-    "price": 5397,
+    "price": 5387,
     "img": {
      "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-shadow-ash.webp",
      "w": 1600,
@@ -792,12 +792,54 @@
     },
     "thumb": {
      "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-shadow-ash-mini.webp",
-     "w": 345,
-     "h": 220
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Twilight Blue",
+    "price": 5387,
+    "img": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-twilight-blue.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-twilight-blue-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Smoke Silver",
+    "price": 5387,
+    "img": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-smoke-silver.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-smoke-silver-mini.webp",
+     "w": 85,
+     "h": 85
+    }
+   },
+   {
+    "name": "Playa Black",
+    "price": 5387,
+    "img": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-playa-black.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-playa-black-mini.webp",
+     "w": 85,
+     "h": 85
     }
    }
   ],
-  "price": 5397,
+  "price": 5387,
   "main": {
    "img": "assets/img/modelos/guerrilla-450/royal-enfield-guerrilla-450-playa-black.webp",
    "w": 1600,
@@ -966,20 +1008,6 @@
     }
    },
    {
-    "name": "Hanle Black",
-    "price": 6187,
-    "img": {
-     "img": "assets/img/modelos/himalayan-450/royal-enfield-himalayan-450-hanle-black.webp",
-     "w": 1600,
-     "h": 900
-    },
-    "thumb": {
-     "img": "assets/img/modelos/himalayan-450/royal-enfield-himalayan-450-hanle-black-mini.webp",
-     "w": 345,
-     "h": 220
-    }
-   },
-   {
     "name": "Kamet White",
     "price": 6437,
     "img": {
@@ -994,7 +1022,7 @@
     }
    },
    {
-    "name": "Hanle Black (Tubeless)",
+    "name": "Hanle Black",
     "price": 6487,
     "img": {
      "img": "assets/img/modelos/himalayan-450/royal-enfield-himalayan-450-hanle-black-tubeless.webp",
@@ -1172,17 +1200,31 @@
   },
   "colors": [
    {
-    "name": "Black Chrome",
-    "price": 7187,
+    "name": "Bruntingthorpe Blue",
+    "price": 6887,
     "img": {
-     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-black-chrome.webp",
-     "w": 540,
-     "h": 304
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-bruntingthorpe-blue.webp",
+     "w": 800,
+     "h": 501
     },
     "thumb": {
-     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-black-chrome-mini.webp",
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-bruntingthorpe-blue-mini.webp",
      "w": 350,
      "h": 230
+    }
+   },
+   {
+    "name": "Vallam Red",
+    "price": 6887,
+    "img": {
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-vallam-red.webp",
+     "w": 1600,
+     "h": 900
+    },
+    "thumb": {
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-vallam-red-mini.webp",
+     "w": 85,
+     "h": 85
     }
    },
    {
@@ -1200,15 +1242,15 @@
     }
    },
    {
-    "name": "Bruntingthorpe Blue",
-    "price": 6887,
+    "name": "Black Chrome",
+    "price": 7187,
     "img": {
-     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-bruntingthorpe-blue.webp",
-     "w": 800,
-     "h": 501
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-black-chrome.webp",
+     "w": 540,
+     "h": 304
     },
     "thumb": {
-     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-bruntingthorpe-blue-mini.webp",
+     "img": "assets/img/modelos/classic-650/royal-enfield-classic-650-black-chrome-mini.webp",
      "w": 350,
      "h": 230
     }
@@ -1903,7 +1945,7 @@
   },
   "colors": [
    {
-    "name": "Broadwalk White",
+    "name": "Boardwalk White",
     "price": 7287,
     "img": {
      "img": "assets/img/modelos/bear-650/royal-enfield-bear-650-broadwalk-white.webp",
@@ -1918,7 +1960,7 @@
    },
    {
     "name": "Wild Honey",
-    "price": 7386,
+    "price": 7387,
     "img": {
      "img": "assets/img/modelos/bear-650/royal-enfield-bear-650-wild-honey.webp",
      "w": 900,
@@ -2074,34 +2116,6 @@
     },
     "thumb": {
      "img": "assets/img/modelos/shotgun-650/royal-enfield-shotgun-650-sheet-metal-grey-mini.webp",
-     "w": 205,
-     "h": 105
-    }
-   },
-   {
-    "name": "Drill Green",
-    "price": 7487,
-    "img": {
-     "img": "assets/img/modelos/shotgun-650/royal-enfield-shotgun-650-drill-green.webp",
-     "w": 900,
-     "h": 506
-    },
-    "thumb": {
-     "img": "assets/img/modelos/shotgun-650/royal-enfield-shotgun-650-drill-green-mini.webp",
-     "w": 205,
-     "h": 105
-    }
-   },
-   {
-    "name": "Plasma Blue",
-    "price": 7487,
-    "img": {
-     "img": "assets/img/modelos/shotgun-650/royal-enfield-shotgun-650-plasma-blue.webp",
-     "w": 900,
-     "h": 506
-    },
-    "thumb": {
-     "img": "assets/img/modelos/shotgun-650/royal-enfield-shotgun-650-plasma-blue-mini.webp",
      "w": 205,
      "h": 105
     }
@@ -2310,21 +2324,7 @@
     }
    },
    {
-    "name": "Interestellar Grey",
-    "price": 7647,
-    "img": {
-     "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-interestellar-grey.webp",
-     "w": 1420,
-     "h": 950
-    },
-    "thumb": {
-     "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-interestellar-grey-mini.webp",
-     "w": 345,
-     "h": 220
-    }
-   },
-   {
-    "name": "Interestellar Green",
+    "name": "Interstellar Green",
     "price": 7647,
     "img": {
      "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-interestellar-green.webp",
@@ -2333,20 +2333,6 @@
     },
     "thumb": {
      "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-interestellar-green-mini.webp",
-     "w": 345,
-     "h": 220
-    }
-   },
-   {
-    "name": "Celestial Red",
-    "price": 7947,
-    "img": {
-     "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-celestial-red.webp",
-     "w": 1420,
-     "h": 950
-    },
-    "thumb": {
-     "img": "assets/img/modelos/super-meteor-650/royal-enfield-super-meteor-650-celestial-red-mini.webp",
      "w": 345,
      "h": 220
     }
