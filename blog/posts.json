@@ -1,5 +1,20 @@
 [
  {
+  "slug": "royal-enfield-bullet-650-clasica-a2",
+  "titulo": "Royal Enfield Bullet 650: la nueva clásica bicilíndrica A2",
+  "descripcion": "Descubre la nueva Royal Enfield Bullet 650, la moto clásica bicilíndrica de 648 cc ideal para el carnet A2. Ven a verla en nuestro concesionario de Móstoles.",
+  "fecha": "2026-12-08",
+  "fechaTxt": "8 dic 2026",
+  "categoria": "Actualidad",
+  "imagen": "/assets/img/modelos/bullet-650/royal-enfield-bullet-650-cannon-black.webp",
+  "imagenAlt": "Royal Enfield Bullet 650 en Royal Enfield Madrid Sur · Royal Enfield Bullet 650: la nueva clásica bicilíndrica A2",
+  "w": 550,
+  "h": 450,
+  "modelo": "bullet-650",
+  "keyword": "Royal Enfield Bullet 650",
+  "palabras": 1060
+ },
+ {
   "slug": "royal-enfield-continental-gt-650-cafe-racer-a2",
   "titulo": "Royal Enfield Continental GT 650: la verdadera café racer A2",
   "descripcion": "Descubre las diferencias entre la Continental GT 650 y la Interceptor para elegir tu café racer A2. Ven a probarla en Móstoles.",
