@@ -1,5 +1,20 @@
 [
  {
+  "slug": "ruta-en-moto-a-chinchon",
+  "titulo": "Ruta en moto a Chinchón: escapada clásica",
+  "descripcion": "Haz una ruta en moto a Chinchón y la Vega del Tajuña. Disfruta del paisaje y la gastronomía con tu moto clásica moderna. ¡Ven a vernos!",
+  "fecha": "2026-12-09",
+  "fechaTxt": "9 dic 2026",
+  "categoria": "Rutas",
+  "imagen": "/assets/img/modelos/interceptor-650/royal-enfield-interceptor-650-mark-2.webp",
+  "imagenAlt": "Royal Enfield Interceptor 650 en Royal Enfield Madrid Sur · Ruta en moto a Chinchón: escapada clásica",
+  "w": 1600,
+  "h": 900,
+  "modelo": "interceptor-650",
+  "keyword": "ruta en moto a Chinchón",
+  "palabras": 857
+ },
+ {
   "slug": "royal-enfield-bullet-650-clasica-a2",
   "titulo": "Royal Enfield Bullet 650: la nueva clásica bicilíndrica A2",
   "descripcion": "Descubre la nueva Royal Enfield Bullet 650, la moto clásica bicilíndrica de 648 cc ideal para el carnet A2. Ven a verla en nuestro concesionario de Móstoles.",
