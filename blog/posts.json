@@ -1,5 +1,20 @@
 [
  {
+  "slug": "rutas-en-moto-sierra-oeste-de-madrid",
+  "titulo": "Rutas en moto Sierra Oeste de Madrid con sabor retro",
+  "descripcion": "Disfruta de las mejores rutas en moto Sierra Oeste de Madrid con una clásica. Descubre paisajes tranquilos y ven a vernos en Móstoles.",
+  "fecha": "2026-12-16",
+  "fechaTxt": "16 dic 2026",
+  "categoria": "Rutas",
+  "imagen": "/assets/img/modelos/hntr-350/royal-enfield-hntr-350-rio-white.webp",
+  "imagenAlt": "Royal Enfield HNTR 350 en Royal Enfield Madrid Sur · Rutas en moto Sierra Oeste de Madrid con sabor retro",
+  "w": 1600,
+  "h": 900,
+  "modelo": "hntr-350",
+  "keyword": "rutas en moto Sierra Oeste de Madrid",
+  "palabras": 731
+ },
+ {
   "slug": "royal-enfield-classic-650-llegada-impacto",
   "titulo": "Royal Enfield Classic 650: la nueva era clásica",
   "descripcion": "Descubre la nueva Royal Enfield Classic 650: estética retro y motor bicilíndrico para el carnet A2. Ven a verla en nuestro concesionario oficial.",
