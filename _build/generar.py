@@ -32,7 +32,6 @@ NEGOCIO = {
     "instagramUser": "@duomomotorbikes",
     "horario": "Lunes a viernes de 10:00 a 14:00 y de 16:00 a 19:30 · Sábados de 10:00 a 14:00",
 }
-WHATSAPP = "34613915505"; WHATSAPP_TXT = "613 91 55 05"
 DIRECCION = f'{NEGOCIO["calle"]}, {NEGOCIO["cp"]} {NEGOCIO["ciudad"]}, {NEGOCIO["provincia"]}'
 MAPS_EMBED = "https://www.google.com/maps?q=Duomo+Motor+Bikes,+Calle+Juan+de+la+Cierva+9,+28936+M%C3%B3stoles,+Madrid&output=embed"
 MAPS_DIR = "https://www.google.com/maps/dir/?api=1&destination=Duomo+Motor+Bikes+Calle+Juan+de+la+Cierva+9+28936+M%C3%B3stoles"
@@ -161,7 +160,6 @@ def footer():
           <a href="{MAPS_DIR}" target="_blank" rel="noopener"><b>Duomo Motor Bikes</b><br>{e(NEGOCIO["calle"])}<br>{NEGOCIO["cp"]} {e(NEGOCIO["ciudad"])} (Madrid)</a>
           <a href="tel:{NEGOCIO["telIntl"]}">{NEGOCIO["tel"]}</a>
           <a href="mailto:{NEGOCIO["email"]}">{NEGOCIO["email"]}</a>
-          <a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">WhatsApp {WHATSAPP_TXT}</a>
           <a href="{NEGOCIO["instagram"]}" target="_blank" rel="noopener">{NEGOCIO["instagramUser"]}</a>
         </address>
       </div>
@@ -172,7 +170,6 @@ def footer():
       <span><a href="/aviso-legal/">Aviso Legal</a> · <a href="/politica-de-cookies/">Política de Cookies</a> · <a href="/politicas-de-privacidad/">Políticas de Privacidad</a></span>
     </div>
   </footer>
-  <a class="wa-float" href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">{ICO["wa"]}</a>
   <script src="/assets/js/config.js"></script>
   <script src="/assets/js/app.js" defer></script>
   <script src="/assets/js/ficha-modal.js" defer></script>
@@ -835,7 +832,6 @@ def page_form(tipo):
         <div class="info-card reveal">
           <div class="info-item"><div class="info-item__ico">{ICO["pin"]}</div><div><h3>Duomo Motor Bikes</h3><p>{e(DIRECCION)}</p></div></div>
           <div class="info-item"><div class="info-item__ico">{ICO["tel"]}</div><div><h3>Teléfono</h3><a href="tel:{NEGOCIO["telIntl"]}">{NEGOCIO["tel"]}</a></div></div>
-          <div class="info-item"><div class="info-item__ico">{ICO["wa"]}</div><div><h3>WhatsApp</h3><a href="https://wa.me/{WHATSAPP}" target="_blank" rel="noopener">{WHATSAPP_TXT}</a></div></div>
           <div class="info-item"><div class="info-item__ico">{ICO["mail"]}</div><div><h3>Email</h3><a href="mailto:{NEGOCIO["email"]}">{NEGOCIO["email"]}</a></div></div>
           <div class="info-item"><div class="info-item__ico">{ICO["star"]}</div><div><h3>4,7 en Google</h3><p>Más de 900 reseñas de vecinos de Madrid Sur</p></div></div>
           <iframe class="map-embed" src="{MAPS_EMBED}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa de Royal Enfield Madrid Sur"></iframe>
@@ -846,7 +842,7 @@ def page_form(tipo):
 """
     title = "Solicitud de prueba · Royal Enfield Madrid Sur" if prueba else "Contacto · Royal Enfield Madrid Sur"
     meta = ("Solicita una prueba de cualquier Royal Enfield (Classic 350, Himalayan 450, Interceptor 650…) en Royal Enfield Madrid Sur, en Móstoles."
-            if prueba else f"Contacta con Royal Enfield Madrid Sur (Duomo Motor Bikes, Móstoles): teléfono {NEGOCIO['tel']}, WhatsApp {WHATSAPP_TXT} y formulario.")
+            if prueba else f"Contacta con Royal Enfield Madrid Sur (Duomo Motor Bikes, Móstoles): teléfono {NEGOCIO['tel']} y formulario.")
     write(url, head(title, meta, url, ld=[crumbs_ld(crumbs), DEALER]) + header("contacto" if not prueba else "") + body + footer())
 
 # ------------------------------------------------------------------ SEO
@@ -879,7 +875,7 @@ def seo_files():
 > Concesionario oficial Royal Enfield en Móstoles (Madrid). Venta de motos Royal Enfield nuevas, prueba, financiación, taller especializado, accesorios y recambios originales y servicio postventa.
 
 - Dirección: {DIRECCION}
-- Teléfono: {NEGOCIO['tel']} · WhatsApp: {WHATSAPP_TXT}
+- Teléfono: {NEGOCIO['tel']}
 - Email: {NEGOCIO['email']}
 - Valoración: 4,7 en Google (más de 900 reseñas)
 
@@ -914,7 +910,7 @@ def _corta(t, n=230):
     t = re.sub(r"<[^>]+>", "", t or "").strip()
     return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
 def _fichas():
-    d = {"_site": {"wa": WHATSAPP, "priceNote": "PVP recomendado · IVA incluido"}}
+    d = {"_site": {"wa": "", "priceNote": "PVP recomendado · IVA incluido"}}
     for m in M:
         d[m["slug"]] = {"name": m["name"], "full": full(m), "cat": f'Gama {m["family"]}', "url": model_url(m),
             "price": m["price"], "pvp": None, "desde": len({c.get("price") for c in m["colors"]}) > 1,
