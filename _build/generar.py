@@ -112,7 +112,7 @@ def head(title, desc, path, og_img="/assets/img/og/royal-enfield-madrid-sur.jpg"
 </head>"""
 
 NAV = [("Inicio", "/", "inicio"), ("Motocicletas", "/#gama", "modelos"), ("Nosotros", "/concesionario-royal-enfield-en-madrid-sur/", "nosotros"),
-       ("Blog", "/blog/", "blog"), ("Contáctanos", "/contacto/", "contacto")]
+       ("Blog", "/blog/", "blog"), ("Cita de taller", "https://citas.duomomotor.com/", "cita-taller"), ("Contáctanos", "/contacto/", "contacto")]
 
 def header(active=""):
     links = "".join(f'<a href="{u}"{" class=\"active\" aria-current=\"page\"" if k == active else ""}>{n}</a>' for n, u, k in NAV)
