@@ -1,5 +1,20 @@
 [
  {
+  "slug": "ruta-en-moto-a-toledo-desde-madrid",
+  "titulo": "Ruta en moto a Toledo desde Madrid: escapada tranquila",
+  "descripcion": "Disfruta de una tranquila ruta en moto a Toledo desde Madrid. Descubre el ritmo relajado, paradas y la moto ideal para esta escapada.",
+  "fecha": "2026-12-23",
+  "fechaTxt": "23 dic 2026",
+  "categoria": "Rutas",
+  "imagen": "/assets/img/modelos/classic-650-125th-anniversary-edition/royal-enfield-classic-650-125th-anniversary-edition-hypershift-red.webp",
+  "imagenAlt": "Royal Enfield Classic 650 125th Anniversary en Royal Enfield Madrid Sur · Ruta en moto a Toledo desde Madrid: escapada tranquila",
+  "w": 550,
+  "h": 450,
+  "modelo": "classic-650-125th-anniversary-edition",
+  "keyword": "ruta en moto a Toledo desde Madrid",
+  "palabras": 870
+ },
+ {
   "slug": "itv-moto-plazos-documentacion-consejos",
   "titulo": "ITV moto: plazos, documentación y cómo pasarla sin sustos",
   "descripcion": "Descubre los plazos, la documentación y los mejores consejos para pasar la ITV moto a la primera y sin sobresaltos. ¡Entra y lee nuestra guía oficial!",
