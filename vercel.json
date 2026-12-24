@@ -8,6 +8,17 @@
       "has": [
         {
           "type": "host",
+          "value": "(?<sub>.*)\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://royalenfield.duomomotor.com/$1",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
           "value": "royalenfieldmadridsur.com"
         }
       ],
